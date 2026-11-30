@@ -4,38 +4,60 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lernwege Übersicht</title>
+<title>Lernwege Wirtschaft und Beruf</title>
 <style>
 :root { --bg: #f8f3ea; --card: #ffffff; --ink: #2a2236; --muted: #675e73; --line: #ddd3c3; --accent: #1d5a99; color-scheme: light; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.5 system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
 main { max-width: 880px; margin: 0 auto; padding: 28px 18px 48px; }
 h1 { font-size: 32px; margin: 0 0 6px; }
-p.lead { margin: 0 0 22px; color: var(--muted); }
+h2 { font-size: 20px; margin: 26px 0 10px; color: var(--muted); }
+p.lead { margin: 0 0 8px; color: var(--muted); }
+a.back { display: inline-block; margin-bottom: 14px; color: var(--accent); font-weight: 700; text-decoration: none; }
 ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+ul.tiles { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
 li a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; color: var(--ink); text-decoration: none; font-weight: 700; }
 li a:hover, li a:focus-visible { border-color: var(--accent); outline: 3px solid rgba(29, 90, 153, .25); outline-offset: 1px; }
-li a span { font-weight: 400; color: var(--muted); font-size: 16px; }
-li a::after { content: "→"; color: var(--accent); font-size: 22px; }
+li a::after { content: "\2192"; color: var(--accent); font-size: 22px; }
 li a > div { flex: 1; }
+li a small { display: block; font-weight: 400; color: var(--muted); font-size: 14px; }
+li a.soon { background: #f1ece2; color: var(--muted); }
+.note a { color: var(--accent); font-weight: 700; }
+ul.plain li { padding: 12px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
 .note { margin-top: 24px; padding: 14px 16px; background: #fdf1d8; border-radius: 12px; font-size: 16px; }
+video { width: 100%; max-width: 760px; border-radius: 12px; background: #000; }
+footer { margin-top: 28px; color: var(--muted); font-size: 14px; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Lernwege</h1>
+  <a class="back" href="../">← Alle Fächer</a>
+  <h1>Wirtschaft und Beruf</h1>
   <p class="lead">Wähle deinen Lernweg. Dein Fortschritt wird auf diesem Gerät gespeichert.</p>
+  <h2>Jahrgangsstufe 5</h2>
   <ul>
-    <li><a href="mittelalter.html"><div>Mittelalter<br><span>Geschichte, Jahrgangsstufe 6</span></div></a></li>
-    <li><a href="recht.html"><div>Recht<br><span>Wirtschaft und Beruf, Jahrgangsstufe 7</span></div></a></li>
-    <li><a href="arbeit.html"><div>Arbeit<br><span>Wirtschaft und Beruf, Jahrgangsstufe 7</span></div></a></li>
-    <li><a href="berufsorientierung.html"><div>Berufsorientierung<br><span>Wirtschaft und Beruf, Jahrgangsstufe 7</span></div></a></li>
-    <li><a href="wirtschaft.html"><div>Wirtschaft<br><span>Wirtschaft und Beruf, Jahrgangsstufe 7</span></div></a></li>
-    <li><a href="technik.html"><div>Technik<br><span>Wirtschaft und Beruf, Jahrgangsstufe 7</span></div></a></li>
-    <li><a href="kurzgeschichte.html"><div>Kurzgeschichte<br><span>Deutsch, Jahrgangsstufe 9</span></div></a></li>
-    <li><a href="china.html"><div>China<br><span>Jahrgangsstufe 10</span></div></a></li>
+    <li><a href="WiB5_Arbeit.html"><div>Arbeit</div></a></li>
+    <li><a href="WiB5_Wirtschaft.html"><div>Wirtschaft</div></a></li>
+    <li><a href="WiB5_Recht.html"><div>Recht</div></a></li>
+    <li><a href="WiB5_Technik.html"><div>Technik</div></a></li>
   </ul>
-  <p class="note">Wenn du fertig bist, erstellst du im Lernweg unter „Sichern und abgeben“ deinen Laufzettel als PDF und schickst ihn deiner Lehrkraft.</p>
+  <h2>Jahrgangsstufe 7</h2>
+  <ul>
+    <li><a href="WiB7_Recht.html"><div>Recht</div></a></li>
+    <li><a href="WiB7_Arbeit.html"><div>Arbeit</div></a></li>
+    <li><a href="WiB7_Berufsorientierung.html"><div>Berufsorientierung</div></a></li>
+    <li><a href="WiB7_Wirtschaft.html"><div>Wirtschaft</div></a></li>
+    <li><a href="WiB7_Technik.html"><div>Technik</div></a></li>
+  </ul>
+  <h2>Jahrgangsstufe 10</h2>
+  <ul>
+    <li><a href="WiB10_Berufsorientierung.html"><div>Berufsorientierung</div></a></li>
+    <li><a href="WiB10_Wirtschaft.html"><div>Wirtschaft</div></a></li>
+    <li><a href="WiB10_Recht.html"><div>Recht</div></a></li>
+    <li><a href="WiB10_Technik.html"><div>Technik</div></a></li>
+  </ul>
+  <p class="note">Wenn du fertig bist, erstellst du im Lernweg unter „Sichern und abgeben“ deinen Laufzettel als PDF und schickst ihn deiner Lehrkraft. Eine Anleitung findest du unter <a href="../Info/">Info</a>.</p>
+  <footer>© 2026 Josef Eckl · Alle Rechte vorbehalten</footer>
 </main>
 </body>
 </html>
